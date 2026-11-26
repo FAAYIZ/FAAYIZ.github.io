@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Printogram: ID Passport Photo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #101828;
+      --muted: #475467;
+      --accent: #155eef;
+      --border: #eaecf0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2c;
+        --text: #f2f4f7;
+        --muted: #d0d5dd;
+        --accent: #84adff;
+        --border: #1d2939;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 32px auto;
+      padding: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h1, h2 {
+      line-height: 1.3;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+    }
+    code {
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>
+      <strong>App:</strong> Printogram: ID Passport Photo (<code>com.printogram.passportphotomaker</code>)<br />
+      <strong>Effective Date:</strong> November 26, 2026
+    </p>
+
+    <p>
+      Printogram: ID Passport Photo ("Printogram", "we", "our") is built with a privacy-first,
+      offline-first architecture. This Privacy Policy explains how your photos, device permissions,
+      and limited optional third-party services are handled when you use the app.
+    </p>
+
+    <h2>1. Photos &amp; On-Device Processing (Zero Cloud Uploads)</h2>
+    <ul>
+      <li><strong>100% Local Processing:</strong> All image decoding, face alignment guide detection,
+        background segmentation, brush masking, color adjustments, print sheet tiling (4&times;6&quot;,
+        5&times;7&quot;, A4, A3, custom), JPEG compression, and PDF generation run strictly on your device.</li>
+      <li><strong>No Photo Uploads:</strong> Printogram never uploads, transmits, stores, or sells your
+        photos, facial landmarks, or biometric data on any external server or cloud service.</li>
+      <li><strong>No User Accounts:</strong> Printogram does not require sign-up, login, or account creation.</li>
+    </ul>
+
+    <h2>2. Device Permissions &amp; Local Storage</h2>
+    <ul>
+      <li><strong>Photo Picker / Gallery Access:</strong> Only photos you explicitly select are read into
+        temporary app memory for editing.</li>
+      <li><strong>Camera (via System Camera App):</strong> When you choose to take a photo, Printogram
+        launches your device's system camera app to capture a temporary local file solely for your edit session.</li>
+      <li><strong>Device Storage (MediaStore):</strong> Exported JPG, PNG, and PDF files are saved locally
+        to your device's Pictures or Downloads folder (<code>Pictures/Printogram</code> or
+        <code>Download/Printogram</code>) and temporary share cache only when you tap Save or Share.</li>
+      <li><strong>Local Preferences (Jetpack DataStore):</strong> Your bonus sheet credit balance, Pro unlock
+        status, and recent preset/sheet selections are stored locally on your device.</li>
+    </ul>
+
+    <h2>3. Optional Advertising &amp; In-App Purchases</h2>
+    <p>
+      Core features—including Single Photo exports and standard 4&times;6&quot; print sheets—work completely
+      offline without ads or purchases.
+    </p>
+    <ul>
+      <li><strong>Google Play Billing (Optional Pro Unlock):</strong> If you choose to purchase the one-time
+        Pro unlock or restore a purchase, payment processing and purchase verification are handled directly by
+        Google Play. Printogram does not collect or store your payment card or billing address details.</li>
+      <li><strong>Advertising (Free Tier Only):</strong> When online and not upgraded to Pro, the Home screen
+        banner or optional rewarded credit ads (if enabled in your release build via Google Mobile Ads / AdMob)
+        may collect standard device identifiers (such as Advertising ID), coarse network/IP info, and ad
+        interaction events as governed by
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        Watching a rewarded ad is strictly optional and never blocks Single Photo or 4&times;6&quot; exports.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because Printogram does not maintain user accounts or upload photos to any server, we retain no personal
+      data remotely. You can delete exported files from your device gallery/Downloads at any time and clear all
+      local app preferences by uninstalling Printogram or clearing app storage in Android Settings.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Printogram is a general-purpose photography utility and is not directed to children under 13. We do not
+      knowingly collect personal information from children.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised
+      effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or Printogram's local data practices, contact:<br />
+      <strong>Developer Support Email:</strong> <em>[Replace with your support email, e.g., support@yourdomain.com]</em>
+    </p>
+  </main>
+</body>
+</html>
